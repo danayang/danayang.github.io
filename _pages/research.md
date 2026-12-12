@@ -28,7 +28,7 @@ This paper studies the problem of inferring a $k$-factor, specifically a spannin
 <b> Finding Planted Cycles in a Random Graph</b>
 [[journal]](https://onlinelibrary.wiley.com/doi/abs/10.1002/rsa.70062)<br> 
 Julia Gaudio, Colin Sandon, Jiaming Xu and Dana Yang.<br> 
-<i>Random Structures \& Algorithms</i>, 2026.
+<i>Random Structures & Algorithms</i>, 2026.
 <details>
 <summary>Abstract</summary>
 In this paper, we study the problem of finding a collection of planted cycles in an Erd\"os-R\'enyi random graph $G \sim \mathcal{G}(n, \lambda/n)$, in analogy to the famous Planted Clique Problem. When the cycles are planted on a uniformly random subset of $\delta n$ vertices, we show that almost-exact recovery (that is, recovering all but a vanishing fraction of planted-cycle edges as $n \to \infty$) is information-theoretically possible if $\lambda < \frac{1}{(\sqrt{2 \delta} + \sqrt{1-\delta})^2}$ and impossible if $\lambda > \frac{1}{(\sqrt{2 \delta} + \sqrt{1-\delta})^2}$. 
@@ -38,7 +38,7 @@ Moreover, despite the worst-case computational hardness of finding long cycles, 
 <b> Is it easier to count communities than find them?</b>
 [[journal]](https://onlinelibrary.wiley.com/doi/full/10.1002/rsa.70071)<br> 
 Cynthia Rush, Fiona Skerman, Alexander S. Wein and Dana Yang.<br> 
-<i>Random Structures \& Algorithms (shorter version in Innovations in Theoretical Computer Science)</i>, 2026.
+<i>Random Structures & Algorithms (shorter version in Innovations in Theoretical Computer Science)</i>, 2026.
 <details>
 <summary>Abstract</summary>
 Random graph models with community structure have been studied extensively in the literature. For both the problems of detecting and recovering community structure, an interesting landscape of statistical and computational phase transitions has emerged. A natural unanswered question is: might it be possible to infer properties of the community structure (for instance, the number and sizes of communities) even in situations where actually finding those communities is believed to be computationally hard? We show the answer is no. In particular, we consider certain hypothesis testing problems between models with different community structures, and we show (in the low-degree polynomial framework) that testing between two options is as hard as finding the communities. Our methods give the first computational lower bounds for testing between two different "planted" distributions, whereas previous results have considered testing between a planted distribution and an i.i.d. "null" distribution. We also show a formal relationship between the low--degree frameworks for recovery in a planted model and for testing two planted models.
