@@ -8,7 +8,7 @@ author_profile: true
 
 ## Publications and Preprints
 <b> Planted Matchings in Random Hypergraphs</b>
-</b>[[arXiv]](https://arxiv.org/abs/2612.05323v1)<br> 
+[[arXiv]](https://arxiv.org/abs/2612.05323v1)<br> 
 Leo Villani and Dana Yang.<br> 
 <i>arXiv preprint</i>, 2026.
 <details>
@@ -17,7 +17,7 @@ This paper studies the $k$-multiway matching problem, where a perfect matching i
 </details>
 
 <b> Phase Transitions in Planted $k$-Factor Recovery</b>
-</b>[[journal]](https://projecteuclid.org/journals/annals-of-applied-probability/volume-36/issue-6/Phase-transitions-in-planted-k-factor-recovery/10.1214/26-AAP2358.short)<br> 
+[[journal]](https://projecteuclid.org/journals/annals-of-applied-probability/volume-36/issue-6/Phase-transitions-in-planted-k-factor-recovery/10.1214/26-AAP2358.short)<br> 
 Julia Gaudio, Colin Sandon, Jiaming Xu and Dana Yang.<br> 
 <i>Annals of Applied Probability (extended abstract in COLT)</i>, 2026.
 <details>
@@ -26,7 +26,7 @@ This paper studies the problem of inferring a $k$-factor, specifically a spannin
 </details>
 
 <b> Finding Planted Cycles in a Random Graph</b>
-</b>[[journal]](https://onlinelibrary.wiley.com/doi/abs/10.1002/rsa.70062)<br> 
+[[journal]](https://onlinelibrary.wiley.com/doi/abs/10.1002/rsa.70062)<br> 
 Julia Gaudio, Colin Sandon, Jiaming Xu and Dana Yang.<br> 
 <i>Random Structures \& Algorithms</i>, 2026.
 <details>
@@ -36,7 +36,7 @@ Moreover, despite the worst-case computational hardness of finding long cycles, 
 </details>
 
 <b> Is it easier to count communities than find them?</b>
-</b>[[journal]](https://onlinelibrary.wiley.com/doi/full/10.1002/rsa.70071)<br> 
+[[journal]](https://onlinelibrary.wiley.com/doi/full/10.1002/rsa.70071)<br> 
 Cynthia Rush, Fiona Skerman, Alexander S. Wein and Dana Yang.<br> 
 <i>Random Structures \& Algorithms (shorter version in Innovations in Theoretical Computer Science)</i>, 2026.
 <details>
@@ -45,7 +45,7 @@ Random graph models with community structure have been studied extensively in th
 </details>
 
 <b> The planted matching problem: Sharp threshold and infinite-order phase transition</b>
-</b>[[journal]](https://link.springer.com/article/10.1007/s00440-023-01208-6)<br> 
+[[journal]](https://link.springer.com/article/10.1007/s00440-023-01208-6)<br> 
 Jian Ding, Yihong Wu, Jiaming Xu and Dana Yang.<br> 
 <i>Probability Theory and Related Fields</i>, 2023.
 <details>
