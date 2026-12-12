@@ -5,7 +5,7 @@ permalink: /teaching/
 author_profile: true
 ---
 ## Faculty Advisor
-* <b>Cornell Data Journal</b></b>[[website]](https://cornelldatajournal.org/)<br> 
+* <b>Cornell Data Journal</b>[[website]](https://cornelldatajournal.org/)<br> 
 2023 - present
 
 ## Instructor
