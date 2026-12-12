@@ -353,8 +353,113 @@ display: none;
 </div>
 
 
-<div id="journal-publications" class="section level2">
-<h2>Journal publications</h2>
+<div id="publications-and-preprints" class="section level2">
+<h2>Publications and Preprints</h2>
+<b> Planted Matchings in Random Hypergraphs</b> </b><a href="https://arxiv.org/abs/2612.05323v1">[arXiv]</a><br> Leo Villani
+and Dana Yang.<br> <i>arXiv preprint</i>, 2026.
+<details>
+<summary>
+Abstract
+</summary>
+This paper studies the <span class="math inline">\(k\)</span>-multiway
+matching problem, where a perfect matching is uniformly planted in a
+<span class="math inline">\(k\)</span>-partite, <span class="math inline">\(k\)</span>-uniform Erd&quot;os-R&#39;enyi hypergraph, with
+<span class="math inline">\(n\)</span> vertices per part, and with edge
+probability <span class="math inline">\(d/n^{k-1}\)</span> (<span class="math inline">\(k\ge 3\)</span>). We consider both unweighted
+graphs and weighted models with different planted and noise edge-weight
+distributions. We prove that both exact and almost exact recovery can be
+attained when <span class="math inline">\(d\)</span> is of constant
+order. We obtain possibility and impossibility conditions of recovery,
+which in the unweighted model, are nearly matching at the constant
+level. In the unweighted model, we show that the optimal normalized
+overlap gradually vanishes as <span class="math inline">\(d\to\infty\)</span>. Our analysis reveals a
+distinctive geometry where the planted matching is separated from every
+other feasible matching by <span class="math inline">\(\Theta(n)\)</span> edges with high probability,
+making exact and almost-exact recovery information-theoretically
+equivalent. We also study two polynomial-time algorithms that achieve
+recovery for sufficiently small constant <span class="math inline">\(d\)</span>. This guarantee matches the
+information-theoretic threshold scaling in <span class="math inline">\(n\)</span> but falls short at the level of
+constants, and we discuss a conjectured statistical-computational gap.
+Furthermore, for the related detection problem, we prove that strong
+detection is possible for <span class="math inline">\(d=o(\sqrt{n})\)</span> and impossible for <span class="math inline">\(d=\Omega(\sqrt{n})\)</span>.
+</details>
+<b> Phase Transitions in Planted <span class="math inline">\(k\)</span>-Factor Recovery</b> </b><a href="https://projecteuclid.org/journals/annals-of-applied-probability/volume-36/issue-6/Phase-transitions-in-planted-k-factor-recovery/10.1214/26-AAP2358.short">[journal]</a><br>
+Julia Gaudio, Colin Sandon, Jiaming Xu and Dana Yang.<br> <i>Annals of
+Applied Probability (extended abstract in COLT)</i>, 2026.
+<details>
+<summary>
+Abstract
+</summary>
+This paper studies the problem of inferring a <span class="math inline">\(k\)</span>-factor, specifically a spanning <span class="math inline">\(k\)</span>-regular graph, planted within an
+Erd&quot;os-R&#39;enyi random graph <span class="math inline">\(G(n,\lambda/n)\)</span>. We show that as the
+average degree <span class="math inline">\(\lambda\)</span> surpasses
+the critical threshold of <span class="math inline">\(1/k\)</span>, the
+inference problem undergoes a transition from almost exact recovery to
+partial recovery. Moreover, as <span class="math inline">\(\lambda\)</span> tends to infinity, the accuracy
+of recovery diminishes to zero. In addition, we characterize the
+recovery accuracy of a linear-time iterative pruning algorithm and show
+that it achieves almost exact recovery when <span class="math inline">\(\lambda &lt; 1/k\)</span>. A key component of our
+analysis is a two-step cycle construction: we first build trees through
+local neighborhood exploration and then connect them by sprinkling using
+reserved edges. Interestingly, for proving impossibility of almost exact
+recovery, we construct <span class="math inline">\(\Theta(n)\)</span>
+many small trees of size <span class="math inline">\(\Theta(1)\)</span>,
+whereas for establishing the algorithmic lower bound, a single large
+tree of size <span class="math inline">\(\Theta(\sqrt{n\log n})\)</span>
+suffices.
+</details>
+<b> Finding Planted Cycles in a Random Graph</b> </b><a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/rsa.70062">[journal]</a><br>
+Julia Gaudio, Colin Sandon, Jiaming Xu and Dana Yang.<br> <i>Random
+Structures &amp; Algorithms</i>, 2026.
+<details>
+<summary>
+Abstract
+</summary>
+In this paper, we study the problem of finding a collection of planted
+cycles in an Erd&quot;os-R&#39;enyi random graph <span class="math inline">\(G
+\sim \mathcal{G}(n, \lambda/n)\)</span>, in analogy to the famous
+Planted Clique Problem. When the cycles are planted on a uniformly
+random subset of <span class="math inline">\(\delta n\)</span> vertices,
+we show that almost-exact recovery (that is, recovering all but a
+vanishing fraction of planted-cycle edges as <span class="math inline">\(n \to \infty\)</span>) is
+information-theoretically possible if <span class="math inline">\(\lambda &lt; \frac{1}{(\sqrt{2 \delta} +
+\sqrt{1-\delta})^2}\)</span> and impossible if <span class="math inline">\(\lambda &gt; \frac{1}{(\sqrt{2 \delta} +
+\sqrt{1-\delta})^2}\)</span>. Moreover, despite the worst-case
+computational hardness of finding long cycles, we design a
+polynomial-time algorithm that attains almost exact recovery when <span class="math inline">\(\lambda &lt; \frac{1}{(\sqrt{2 \delta} +
+\sqrt{1-\delta})^2}\)</span>. This stands in stark contrast to the
+Planted Clique Problem, where a significant computational-statistical
+gap is widely conjectured. A key technical contribution is a novel
+generating-function approach for counting imbalanced circuits that arise
+in decompositions of the symmetric difference between the planted cycles
+and alternative feasible solutions.
+</details>
+<b> Is it easier to count communities than find them?</b> </b><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/rsa.70071">[journal]</a><br>
+Cynthia Rush, Fiona Skerman, Alexander S. Wein and Dana Yang.<br>
+<i>Random Structures &amp; Algorithms (shorter version in Innovations in
+Theoretical Computer Science)</i>, 2026.
+<details>
+<summary>
+Abstract
+</summary>
+Random graph models with community structure have been studied
+extensively in the literature. For both the problems of detecting and
+recovering community structure, an interesting landscape of statistical
+and computational phase transitions has emerged. A natural unanswered
+question is: might it be possible to infer properties of the community
+structure (for instance, the number and sizes of communities) even in
+situations where actually finding those communities is believed to be
+computationally hard? We show the answer is no. In particular, we
+consider certain hypothesis testing problems between models with
+different community structures, and we show (in the low-degree
+polynomial framework) that testing between two options is as hard as
+finding the communities. Our methods give the first computational lower
+bounds for testing between two different “planted” distributions,
+whereas previous results have considered testing between a planted
+distribution and an i.i.d. “null” distribution. We also show a formal
+relationship between the low–degree frameworks for recovery in a planted
+model and for testing two planted models.
+</details>
 <b> The planted matching problem: Sharp threshold and infinite-order
 phase transition</b> </b><a href="https://link.springer.com/article/10.1007/s00440-023-01208-6">[journal]</a><br>
 Jian Ding, Yihong Wu, Jiaming Xu and Dana Yang.<br> <i>Probability
@@ -384,11 +489,11 @@ sharp threshold simplifies to <span class="math inline">\(\lambda =
 4\)</span>, we prove that when <span class="math inline">\(\lambda\leq
 4-\epsilon\)</span>, the optimal reconstruction error is <span class="math inline">\(\exp(-\Theta(1/\sqrt{\epsilon}))\)</span>,
 confirming the conjectured infinite-order phase transition in [Semerjian
-et al. 2020]
+et al. 2020].
 </details>
 <b> Learner-Private Convex Optimization</b> <a href="https://ieeexplore.ieee.org/abstract/document/9875320?casa_token=BnHabSfFtJsAAAAA:3PeJZHR2i_aTg1jUttzQ0SyI8yG9jknW8d2SZp3CZzigZNJvlozHQMUkKaUs3M7DGYaj9Fg">[journal]</a><br>
 Jiaming Xu, Kuang Xu and Dana Yang.<br> <i>IEEE Transactions on
-Information Theory</i>, 2022.
+Information Theory (shorter version in ICML)</i>, 2022.
 <details>
 <summary>
 Abstract
@@ -417,10 +522,42 @@ largely enabled by tools from the theory of Dirichlet processes, as well
 as more sophisticated lines of analysis aimed at measuring the amount of
 information leakage under a full-gradient oracle.
 </details>
+<b> Optimal query complexity for private sequential learning against
+eavesdropping</b> <a href="http://danayang.github.io/files/PSL_AISTATS_main.pdf">[pdf]</a> <a href="http://danayang.github.io/files/PSL_AISTATS_supp.pdf">[supplement]</a>
+<a href="https://arxiv.org/abs/1909.09836">[arXiv]</a> <br> Jiaming Xu,
+Kuang Xu and Dana Yang.<br> <i>AISTATS</i>, 2021.
+<details>
+<summary>
+Abstract
+</summary>
+<p>We study the query complexity of a learner-private sequential
+learning problem, motivated by the privacy and security concerns due to
+eavesdropping that arise in practical applications such as pricing and
+Federated Learning. A learner tries to estimate an unknown scalar value,
+by sequentially querying an external database and receiving binary
+responses; meanwhile, a third-party adversary observes the learner’s
+queries but not the responses. The learner’s goal is to design a
+querying strategy with the minimum number of queries (optimal query
+complexity) so that she can accurately estimate the true value, while
+the eavesdropping adversary even with the complete knowledge of her
+querying strategy cannot.</p>
+We develop new querying strategies and analytical techniques and use
+them to prove tight upper and lower bounds on the optimal query
+complexity. The bounds almost match across the entire parameter range,
+substantially improving upon existing results. We thus obtain a complete
+picture of the optimal query complexity as a function of the estimation
+accuracy and the desired levels of privacy. We also extend the results
+to sequential learning models in higher dimensions, and where the binary
+responses are noisy. Our analysis leverages a crucial insight into the
+nature of private learning problem, which suggests that the query
+trajectory of an optimal learner can be divided into distinct phases
+that focus on pure learning versus learning and obfuscation,
+respectively.
+</details>
 <b>Consistent recovery threshold of hidden nearest neighbor graphs
 </b><a href="https://ieeexplore.ieee.org/abstract/document/9446505">[journal]</a><br>
 Jian Ding, Yihong Wu, Jiaming Xu and Dana Yang.<br> <i>IEEE Transactions
-on Information Theory</i>, 2021.
+on Information Theory (shorter version in COLT)</i>, 2021.
 <details>
 <summary>
 Abstract
@@ -474,6 +611,66 @@ encountered in Gaussian deconvolution problems. Part of our analysis
 also involves the optimality of the proposed estimator. We provide a
 lower bound for the minimax rate of estimation in Hausdorff distance
 that is <span class="math inline">\(\Omega_d(1/\log^2 n)\)</span>.
+</details>
+<b> The cost-free nature of optimally tuning Tikhonov regularizers and
+other ordered smoothers</b> <a href="http://danayang.github.io/files/cost_free.pdf">[pdf]</a> <a href="http://danayang.github.io/files/cost_free_supp.pdf">[supplement]</a><br>
+Pierre C. Bellec and Dana Yang. <i>ICML</i>, 2020.
+<details>
+<summary>
+Abstract
+</summary>
+We consider the problem of selecting the best estimator among a family
+of Tikhonov regularized estimators, or, alternatively, to select a
+linear combination of these regularizers that is as good as the best
+regularizer in the family. Our theory reveals that if the Tikhonov
+regularizers share the same penalty matrix with different tuning
+parameters, a convex procedure based on <span class="math inline">\(Q\)</span>-aggregation achieves the mean square
+error of the best estimator, up to a small error term no larger than
+<span class="math inline">\(C\sigma^2\)</span>, where <span class="math inline">\(\sigma^2\)</span> is the noise level and <span class="math inline">\(C&gt;0\)</span> is an absolute constant.
+Remarkably, the error term does not depend on the number of estimators
+as long as they share the same penalty matrix, i.e., it applies to any
+grid of tuning parameters, no matter how large the cardinality of the
+grid is. This reveals the surprising “cost-free” nature of optimally
+tuning Tikhonov regularizers, in striking contrast with the existing
+literature on aggregation of estimators where one typically has to pay a
+cost of <span class="math inline">\(\sigma^2\log(M)\)</span> where <span class="math inline">\(M\)</span> is the number of estimators in the
+family. The result holds, more generally, for any family of ordered
+linear smoothers. This encompasses Ridge regression as well as Principal
+Component Regression. The result is extended to the problem of
+aggregating Tikhonov regularizers with different penalty matrices.
+</details>
+<b>Consistent recovery threshold of hidden nearest neighbor graphs
+(extended abstract) </b><a href="http://danayang.github.io/files/NN_COLT.pdf">[pdf]</a> <br> Jian
+Ding, Yihong Wu, Jiaming Xu and Dana Yang.<br> <i>COLT</i>, 2020.
+<details>
+<summary>
+Abstract
+</summary>
+Motivated by applications such as discovering strong ties in social
+networks and assembling genome subsequences in biology, we study the
+problem of recovering a hidden <span class="math inline">\(2k\)</span>-nearest neighbor (NN) graph in an
+<span class="math inline">\(n\)</span>-vertex complete graph, whose edge
+weights are independent and distributed according to <span class="math inline">\(P_n\)</span> for edges in the hidden <span class="math inline">\(2k\)</span>-NN graph and <span class="math inline">\(Q_n\)</span> otherwise. The special case of
+Bernoulli distributions corresponds to a variant of the Watts-Strogatz
+small-world graph. We focus on two types of asymptotic recovery
+guarantees as <span class="math inline">\(n\to \infty\)</span>: (1)
+exact recovery: all edges are classified correctly with probability
+tending to one; (2) almost exact recovery: the expected number of
+misclassified edges is <span class="math inline">\(o(nk)\)</span>. We
+show that the maximum likelihood estimator achieves (1) exact recovery
+for <span class="math inline">\(2 \le k \le n^{o(1)}\)</span> if <span class="math inline">\(\lim\inf\frac{2\alpha_n}{\log n}&gt;1\)</span>;
+(2) almost exact recovery for <span class="math inline">\(1\le k\le
+o\left(\frac{\log n}{\log\log n}\right)\)</span> if <span class="math inline">\(\liminf \frac{kD(P_n||Q_n)}{\log n}&gt;1\)</span>,
+where <span class="math inline">\(\alpha_n \triangleq -2 \log \int
+\sqrt{d P_n d Q_n}\)</span> is the Rényi divergence of order <span class="math inline">\(\frac{1}{2}\)</span> and <span class="math inline">\(D(P_n||Q_n)\)</span> is the Kullback-Leibler
+divergence. Under mild distributional assumptions, these conditions are
+shown to be information-theoretically necessary for any algorithm to
+succeed. A key challenge in the analysis is the enumeration of <span class="math inline">\(2k\)</span>-NN graphs that differ from the hidden
+one by a given number of edges. We also analyze several computationally
+efficient algorithms are provide sufficient conditions under which they
+ahieve exact/almost exact recovery. In particular, we develop a
+polynomial-time algorithm that attains the threshold for exact recovery
+under the small-world model.
 </details>
 <b> Posterior asymptotic normality for an individual coordinate in
 high-dimensional linear regression</b> <a href="https://projecteuclid.org/euclid.ejs/1569290683">[journal]</a><br>
@@ -562,130 +759,6 @@ DNA and protein sequences with high level of stability. The approach can
 be also applied to similarity analysis of protein sequences by graphic
 representations, as well as general two dimensional shape matching.
 </details>
-</div>
-<div id="conference-publications" class="section level2">
-<h2>Conference publications</h2>
-<b> Is it easier to count communities than find them?</b> <a href="https://arxiv.org/abs/2212.10872">[arXiv]</a><br> Cynthia Rush,
-Fiona Skerman, Alexander S. Wein and Dana Yang.<br> <i>Innovations in
-Theoretical Computer Science Conference</i>, 2023.
-<details>
-<summary>
-Abstract
-</summary>
-Random graph models with community structure have been studied
-extensively in the literature. For both the problems of detecting and
-recovering community structure, an interesting landscape of statistical
-and computational phase transitions has emerged. A natural unanswered
-question is: might it be possible to infer properties of the community
-structure (for instance, the number and sizes of communities) even in
-situations where actually finding those communities is believed to be
-computationally hard? We show the answer is no. In particular, we
-consider certain hypothesis testing problems between models with
-different community structures, and we show (in the low-degree
-polynomial framework) that testing between two options is as hard as
-finding the communities. In addition, our methods give the first
-computational lower bounds for testing between two different “planted”
-distributions, whereas previous results have considered testing between
-a planted distribution and an i.i.d. “null” distribution.
-</details>
-<p><b> Learner-Private Convex Optimization</b> <a href="http://danayang.github.io/files/PrivateCO_ICML_main.pdf">[pdf]</a>
-<a href="http://danayang.github.io/files/PrivateCO_ICML_supp.pdf">[supplement]</a><br>
-Jiaming Xu, Kuang Xu and Dana Yang.<br> <i>ICML</i>, 2021.</p>
-<b> Optimal query complexity for private sequential learning against
-eavesdropping</b> <a href="http://danayang.github.io/files/PSL_AISTATS_main.pdf">[pdf]</a> <a href="http://danayang.github.io/files/PSL_AISTATS_supp.pdf">[supplement]</a>
-<a href="https://arxiv.org/abs/1909.09836">[arXiv]</a> <br> Jiaming Xu,
-Kuang Xu and Dana Yang.<br> <i>AISTATS</i>, 2021.
-<details>
-<summary>
-Abstract
-</summary>
-<p>We study the query complexity of a learner-private sequential
-learning problem, motivated by the privacy and security concerns due to
-eavesdropping that arise in practical applications such as pricing and
-Federated Learning. A learner tries to estimate an unknown scalar value,
-by sequentially querying an external database and receiving binary
-responses; meanwhile, a third-party adversary observes the learner’s
-queries but not the responses. The learner’s goal is to design a
-querying strategy with the minimum number of queries (optimal query
-complexity) so that she can accurately estimate the true value, while
-the eavesdropping adversary even with the complete knowledge of her
-querying strategy cannot.</p>
-We develop new querying strategies and analytical techniques and use
-them to prove tight upper and lower bounds on the optimal query
-complexity. The bounds almost match across the entire parameter range,
-substantially improving upon existing results. We thus obtain a complete
-picture of the optimal query complexity as a function of the estimation
-accuracy and the desired levels of privacy. We also extend the results
-to sequential learning models in higher dimensions, and where the binary
-responses are noisy. Our analysis leverages a crucial insight into the
-nature of private learning problem, which suggests that the query
-trajectory of an optimal learner can be divided into distinct phases
-that focus on pure learning versus learning and obfuscation,
-respectively.
-</details>
-<b> The cost-free nature of optimally tuning Tikhonov regularizers and
-other ordered smoothers</b> <a href="http://danayang.github.io/files/cost_free.pdf">[pdf]</a> <a href="http://danayang.github.io/files/cost_free_supp.pdf">[supplement]</a><br>
-Pierre C. Bellec and Dana Yang. <i>ICML</i>, 2020.
-<details>
-<summary>
-Abstract
-</summary>
-We consider the problem of selecting the best estimator among a family
-of Tikhonov regularized estimators, or, alternatively, to select a
-linear combination of these regularizers that is as good as the best
-regularizer in the family. Our theory reveals that if the Tikhonov
-regularizers share the same penalty matrix with different tuning
-parameters, a convex procedure based on <span class="math inline">\(Q\)</span>-aggregation achieves the mean square
-error of the best estimator, up to a small error term no larger than
-<span class="math inline">\(C\sigma^2\)</span>, where <span class="math inline">\(\sigma^2\)</span> is the noise level and <span class="math inline">\(C&gt;0\)</span> is an absolute constant.
-Remarkably, the error term does not depend on the number of estimators
-as long as they share the same penalty matrix, i.e., it applies to any
-grid of tuning parameters, no matter how large the cardinality of the
-grid is. This reveals the surprising “cost-free” nature of optimally
-tuning Tikhonov regularizers, in striking contrast with the existing
-literature on aggregation of estimators where one typically has to pay a
-cost of <span class="math inline">\(\sigma^2\log(M)\)</span> where <span class="math inline">\(M\)</span> is the number of estimators in the
-family. The result holds, more generally, for any family of ordered
-linear smoothers. This encompasses Ridge regression as well as Principal
-Component Regression. The result is extended to the problem of
-aggregating Tikhonov regularizers with different penalty matrices.
-</details>
-<b>Consistent recovery threshold of hidden nearest neighbor graphs
-(extended abstract) </b><a href="http://danayang.github.io/files/NN_COLT.pdf">[pdf]</a> <br> Jian
-Ding, Yihong Wu, Jiaming Xu and Dana Yang.<br> <i>COLT</i>, 2020.
-<details>
-<summary>
-Abstract
-</summary>
-Motivated by applications such as discovering strong ties in social
-networks and assembling genome subsequences in biology, we study the
-problem of recovering a hidden <span class="math inline">\(2k\)</span>-nearest neighbor (NN) graph in an
-<span class="math inline">\(n\)</span>-vertex complete graph, whose edge
-weights are independent and distributed according to <span class="math inline">\(P_n\)</span> for edges in the hidden <span class="math inline">\(2k\)</span>-NN graph and <span class="math inline">\(Q_n\)</span> otherwise. The special case of
-Bernoulli distributions corresponds to a variant of the Watts-Strogatz
-small-world graph. We focus on two types of asymptotic recovery
-guarantees as <span class="math inline">\(n\to \infty\)</span>: (1)
-exact recovery: all edges are classified correctly with probability
-tending to one; (2) almost exact recovery: the expected number of
-misclassified edges is <span class="math inline">\(o(nk)\)</span>. We
-show that the maximum likelihood estimator achieves (1) exact recovery
-for <span class="math inline">\(2 \le k \le n^{o(1)}\)</span> if <span class="math inline">\(\lim\inf\frac{2\alpha_n}{\log n}&gt;1\)</span>;
-(2) almost exact recovery for <span class="math inline">\(1\le k\le
-o\left(\frac{\log n}{\log\log n}\right)\)</span> if <span class="math inline">\(\liminf \frac{kD(P_n||Q_n)}{\log n}&gt;1\)</span>,
-where <span class="math inline">\(\alpha_n \triangleq -2 \log \int
-\sqrt{d P_n d Q_n}\)</span> is the Rényi divergence of order <span class="math inline">\(\frac{1}{2}\)</span> and <span class="math inline">\(D(P_n||Q_n)\)</span> is the Kullback-Leibler
-divergence. Under mild distributional assumptions, these conditions are
-shown to be information-theoretically necessary for any algorithm to
-succeed. A key challenge in the analysis is the enumeration of <span class="math inline">\(2k\)</span>-NN graphs that differ from the hidden
-one by a given number of edges. We also analyze several computationally
-efficient algorithms are provide sufficient conditions under which they
-ahieve exact/almost exact recovery. In particular, we develop a
-polynomial-time algorithm that attains the threshold for exact recovery
-under the small-world model.
-</details>
-</div>
-<div id="preprints" class="section level2">
-<h2>Preprints</h2>
 <b> Rapid mixing of a Markov chain for the exponentially weighted
 aggregation estimator</b> <a href="https://arxiv.org/abs/1909.11773">[arXiv]</a> <br> David Pollard
 and Dana Yang. <i>arXiv:1909.11773</i>, 2019.
@@ -728,9 +801,6 @@ objective is to characterize the dependence of the birth weights of the
 babies on demographic attributes of the birth mother; the protected
 attribute is the mother’s race.
 </details>
-</div>
-<div id="miscellaneous-manuscripts" class="section level2">
-<h2>Miscellaneous manuscripts</h2>
 <b> Remarks on Kneip’s linear smoothers</b> <a href="https://arxiv.org/abs/1405.1744">[arXiv]</a> <br> Sören R. Künzel,
 David Pollard and Dana Yang. <i>arXiv:1405.1744</i>, 2014.
 <details>
