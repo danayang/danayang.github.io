@@ -12,7 +12,7 @@ I am an assistant professor at Cornell University, in the department of statisti
 
 Research interests
 ======
-I have a fairly eclectic collection of research interests and enjoy exploring new research directions. My PhD thesis "A few topics in statistics" is available [here](http://danayang.github.io/files/thesis.pdf).
+I have a fairly eclectic collection of research interests and enjoy exploring new research directions. More recently, my work has focused on structural inference in random graphs. Some of the topics I have worked on include:
 
 * frequentists' justification of Bayesian procedures
 * rapid mixing of Markov chains
@@ -23,6 +23,8 @@ I have a fairly eclectic collection of research interests and enjoy exploring ne
 * shape-constrained nonparametric estimation
 * private sequential learning
 * ...
+
+My PhD thesis "A few topics in statistics" is available [here](http://danayang.github.io/files/thesis.pdf).
 
 Contact
 ======
