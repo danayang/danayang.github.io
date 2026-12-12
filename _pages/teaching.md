@@ -4,7 +4,24 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
+## Faculty Advisor
+* <b>Cornell Data Journal</b></b>[[website]](https://cornelldatajournal.org/)<br> 
+2023 - present
+
 ## Instructor
+
+* <b>STSCI4100/STSCI5111/ILRST4100/BTRY4100: Multivariate Analysis</b>
+
+    Spring 2026, Cornell University
+
+* <b>STSCI/BTRY 7170: Theory of Linear Models</b>
+
+    Fall 2025, Cornell University
+
+* <b>STSCI4100/STSCI5111/ILRST4100/BTRY4100: Multivariate Analysis</b>
+
+    Spring 2025, Cornell University
+
 * <b>STSCI4030/STSCI5030/BTRY4030: Linear Models with Matrices</b>
 
     Fall 2024, Cornell University
